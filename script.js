@@ -11,7 +11,7 @@ const novaTarefa = () => {
     let tarefaadd = document.querySelector("#textotarefa")
 
 
-    tarefas.forEach((item) => {
+    tarefas.forEach((item, index) => {
         const addnovoItem = document.createElement("li");
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
@@ -41,9 +41,10 @@ const novaTarefa = () => {
         ulTarefas.appendChild(addnovoItem);
 
         botao.addEventListener("click", () => {
-            addnovoItem.remove();
-
+          
+            tarefas.splice(index, 1);
            
+            novaTarefa();
     });
 
     });
