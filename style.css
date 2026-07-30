@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(to bottom, #1f1f1f 50%, #3a3a3a);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    padding: 50px;
+    background-color: #1c1c1c;
+    border: none;
+    border-radius: 20px;
+}
+
+.tarefas {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 35px;
+    margin: 10px;
+    align-items: center;
+    color: white;
+}
+
+.inputbtn {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+}
+
+#adicionartarefa {
+    height: 30px;
+    width: 100%;
+    margin: 5px;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(230, 230, 234);
+    transition: 0.5s;
+}
+
+#adicionartarefa:hover {
+    background-color: #666262;
+}
+
+#adicionarnovatarefa {
+    height: 30px;
+    width: 50%;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(160, 160, 192);
+    transition: 0.5s;
+}
+
+#adicionarnovatarefa:hover {
+    background-color: rgb(95, 95, 116);
+}
+
+#listadeTarefas li{
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+gap: 12px;
+padding: 0 15px;
+align-items: center;
+width: auto;
+text-align: center;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+background-color: aliceblue;
+color: black;
+height: 50px;
+border: none;
+border-radius: 8px;
+margin: 10px;
+list-style-type: none;
+transition: 0.5s;
+}
+
+#listadeTarefas li:hover {
+background-color: rgb(188, 194, 200);
+color:#282020;
+}
+
+
+.deletar{
+
+    margin: 10px;
+    height: 30px;
+    width: 25%;
+    text-align: center;
+    border:none;
+    border-radius: 8px;
+    background-color: rgb(166, 166, 193);
+    color: rgb(0, 0, 0);
+}
+
+.deletar:hover {
+    background-color: rgb(95, 95, 116);
+}
+
+#rodape {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    color: aliceblue;
+}
