@@ -1,4 +1,4 @@
-# to do list do bn
+# to do list
 Lista de tarefas com HTML, CSS e JS puro
 Projeto simples, apenas para treino
 [Acesse clicando aqui](https://brayhannascimento.github.io/to-do-list-do-bn/)
